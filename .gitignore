@@ -1,0 +1,14 @@
+# Local deployment notes and runtime data
+/private/
+/.runtime/
+.env
+.env.*
+!.env.example
+*.local.*
+*.log
+*.pem
+*.key
+*.p12
+id_ed25519*
+id_rsa*
+cookies.txt
